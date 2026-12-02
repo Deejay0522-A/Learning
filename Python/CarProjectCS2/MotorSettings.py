@@ -31,25 +31,25 @@ class Controls():
             print("throttle down")
         stopper.sleep(0.1)
         return pwr
-    
+
     @staticmethod
     def MotorSet(dir: str):
         if dir.lower() == 'forward':
             in1.ChangeState(True)
             in4.ChangeState(True)
-            
+
         elif dir.lower() == 'backward':
             in2.ChangeState(True)
             in3.ChangeState(True)
-        
+
         else:
             in1.ChangeState(False)
             in2.ChangeState(False)
             in3.ChangeState(False)
             in4.ChangeState(False)
 
-        print(in1,in2,in3,in4) 
-    
+        print(in1,in2,in3,in4)
+
     @staticmethod
     def RudderSet(dir):
         print("rudder change")
@@ -106,26 +106,26 @@ class Controls():
             print("throttle down")
         time.sleep(0.1)
         return pwr
-    
+
     @staticmethod
     def Movement(dir: str):
         if dir.lower() == 'forward':
             print("Moving Ahead.")
             forwardL.ChangeState(True)
             forwardR.ChangeState(True)
-            
+
         elif dir.lower() == 'backward':
             print("Falling Back")
             backwardL.ChangeState(True)
             backwardR.ChangeState(True)
-        
+
         else:
             print("off")
             forwardL.ChangeState(False)
             forwardR.ChangeState(False)
             backwardL.ChangeState(False)
             backwardR.ChangeState(False)
-    
+
     @staticmethod
     def Rotation(dir):
         print("rudder change")
