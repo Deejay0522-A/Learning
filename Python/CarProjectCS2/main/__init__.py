@@ -1,9 +1,10 @@
+import builtins
 import pygame
 from MotorSettings import *
 
 pygame.init()
 
-access = input(
+access = builtins.input(
     "Which type of control are you using? \ncontroller = controller input \nkeyboard = keyboard input"
 )
 
@@ -27,14 +28,17 @@ while running:
             running = False
             break
         if e.type == pygame.KEYDOWN:
-            if e.key == pygame.K_w:
-                Controls.Movement("forward")
-            elif e.key == pygame.K_s:
-                Controls.Movement("backward")
-            elif e.key == pygame.K_a:
+            if e.key == pygame.K_a:
                 Controls.Rotation("left")
             elif e.key == pygame.K_a:
                 Controls.Rotation("right")
+    keys = pygame.key.get_pressed()
+
+    if keys[pygame.K_w]:
+        Controls.Movement("forward")
+    elif keys[pygame.K_w]:
+        Controls.Movement("backward")
+
 
     x = controller.get_axis(0)
     y = controller.get_axis(1)

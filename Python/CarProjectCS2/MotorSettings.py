@@ -14,7 +14,9 @@ class Pin():
         output(pinNum, LOW)
         pass
     def ChangeState(self, newState):
-        if newState:
+        if newState == self.state:
+            pass
+        elif newState:
             self.state = True
             output(self.pinNum, HIGH)
         else:
