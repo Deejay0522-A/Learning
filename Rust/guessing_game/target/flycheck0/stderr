@@ -1,2 +1,9 @@
-    Checking guessing_game v0.1.0 (/home/deniselopez/Documents/Github/Learning/Rust/guessing_game)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.03s
+    Checking cfg-if v1.0.5
+    Checking rand_core v0.10.1
+    Checking cpufeatures v0.3.1
+    Checking libc v0.2.191
+    Checking chacha20 v0.10.2
+    Checking getrandom v0.4.3
+    Checking rand v0.10.4
+    Checking guessing_game v0.1.0 (/home/dee/Documents/GitHub/Learning/Rust/guessing_game)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.93s
