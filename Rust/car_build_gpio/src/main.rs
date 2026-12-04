@@ -50,9 +50,9 @@ fn main() -> io::Result<()> {
     Ok(())
 }
 
-fn motor_controller(motor_left : Motor, motor_right : Motor) {
+fn motor_controller(motor_left : Motor, motor_right : Motor, dir : &str) {
 
 }
-fn servo_controller(servo: Servo) {
+fn servo_controller(servo: Servo, dir : &str) {
 
 }
