@@ -12,13 +12,13 @@ Points Per Form: 36
 \
 <img src="./Images/BaseReq.jpg" width="200" alt="Dahlia's Stand, AM//Radio, or, AM/R">
 \
-POWER: A
+POWER: B
 \
 SPEED: C
 \
 PRECISION: INF
 \
-DURABILITY: B
+DURABILITY: D
 \
 RANGE: A (200 meters with waste spit) 
 \
@@ -33,13 +33,13 @@ Secreets a goey black substance through fission reactions, similar to how Shin G
 \
 <img src="./Images/Mummy.png" width="200" alt="Dahlia's Stand, AM//Radio, or, AM/R">
 \
-POWER: A
+POWER: INF
 \
-SPEED: D
+SPEED: E
 \
-PRECISION: A
+PRECISION: C
 \
-DURABILITY: A
+DURABILITY: B
 \
 RANGE: A (2km with Atomic Laser) 
 \
@@ -59,7 +59,7 @@ SPEED: B
 \
 PRECISION: A
 \
-DURABILITY: A
+DURABILITY: C
 \
 RANGE: INF (uses lightning, a photon based attack)
 \
@@ -67,7 +67,7 @@ LEARNING: D
 
 Ability: 
 \
-The stand can unravel itself as gause to repair itself after taking damage, and to increase the range of its attacks.
+This stand is a direct reference to King Ghidora, specifically from the Minus series. Ghidora is that of an alien generator, using thunder like electricity through her fingertips, similar to how Kaiju no. 9 with its body detachment works in Kaiju no. 8.
 
 (Mothra | Dracula)
 \
@@ -77,17 +77,17 @@ POWER: A
 \
 SPEED: INF 
 \
-PRECISION: A
+PRECISION: D
 \
-DURABILITY: A
+DURABILITY: B
 \
-RANGE: A 
+RANGE: C
 \
 LEARNING: D
 
 Ability: 
 \
-The stand can unravel itself as gause to repair itself after taking damage, and to increase the range of its attacks.
+This part of the stand directly references Mothra, giving an opposite effect of what would be of a vampire. Mothra
 
 (Biollante | Mummy)
 \
@@ -95,7 +95,7 @@ The stand can unravel itself as gause to repair itself after taking damage, and 
 \
 POWER: A
 \
-SPEED: A
+SPEED: E
 \
 PRECISION: A
 \
