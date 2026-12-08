@@ -27,7 +27,7 @@ LEARNING: D
 \
 Ability: 
 \
-Secreets a goey black substance through fission reactions, similar to how Shin Godzilla does. Extremely hot to the touch and direct contact will induce radiation poisoning, the more use, the more she melts. Requiem also has a time which consumes less stamina than seraphim, but does induce heavy strain on Dahlia. Once the stand fully melts, AM//R will return to her normal form and will stay within it for at least 10 hours before its second use. It can also spit the fission waste directly at an enemy to forcibly induce a radiation debuff; this waste is comparable to subsonic ammo.
+Secreets a goey black substance through fission reactions, similar to how Shin Godzilla does. Extremely hot to the touch and direct contact will induce radiation poisoning, the more use, the more she melts. Requiem also has a time which consumes less stamina than seraphim, but does induce heavy strain on Dahlia. Once the stand fully melts, AM//R will return to her normal form and will stay within it for at least 10 hours before its second use. It can also spit the fission waste directly at an enemy to forcibly induce a radiation debuff; this waste is comparable to subsonic ammo. (7 points)
 
 (Godzilla | Seraphim)
 \
@@ -47,7 +47,7 @@ LEARNING: D
 
 Ability: 
 \
-This stand directly references Godzilla, giving her an atomic laser similar to Planet of The Monsters. Like Seraphim from before, she owns a weapon filled with her radiation, this radiation is contained although it does look cool as a blue glowing sword with a black hilt, especially with the electricity running into the ground from the charge.
+This stand directly references Godzilla, giving her an atomic laser similar to Planet of The Monsters. Like Seraphim from before, she owns a weapon filled with her radiation, this radiation is contained although it does look cool as a blue glowing sword with a black hilt, especially with the electricity running into the ground from the charge. (7-8 points?)
 
 (Ghidora | Black Lagoon)
 \
@@ -87,7 +87,7 @@ LEARNING: D
 
 Ability: 
 \
-This part of the stand directly references Mothra, giving an opposite effect of what would be of a vampire. Mothra
+This part of the stand directly references Mothra, giving an opposite effect of what would be of a vampire. Mothra has large wings, yet cannot fly, and can disperse part of herself (also decreases time) to heal others. This can restore one hit to people and can only be used twice before the stand disperses to normal.
 
 (Biollante | Mummy)
 \
@@ -107,7 +107,7 @@ LEARNING: D
 
 Ability: 
 \
-The stand can unravel itself as gause to repair itself after taking damage, and to increase the range of its attacks.
+This part directly references Biollante, being he is a giant chrimera of a human, rose, and godzilla. She has giant tentacle legs which can be used for grabbing things and people. The tentacles can also spit acid, burning what it hits.
 
 (Monster X | Frankenstein)
 \
@@ -115,9 +115,9 @@ The stand can unravel itself as gause to repair itself after taking damage, and 
 \
 POWER: INF
 \
-SPEED: B
+SPEED: A
 \
-PRECISION: C
+PRECISION: D
 \
 DURABILITY: A
 \
@@ -127,17 +127,17 @@ LEARNING: D
 
 Ability: 
 \
-Dude just throws hands. Straight haymakers.
+This part of the stand directly references Monster X. Dude just throws hands. Straight haymakers. HUSS HUSS HUSS HUSS
 
 (King Kong | Werewolf)
 \
 <img src="./Images/Mummy.png" width="200" alt="Dahlia's Stand, AM//Radio, or, AM/R">
 \
-POWER: C
+POWER: A
 \
-SPEED: B
+SPEED: C
 \
-PRECISION: C
+PRECISION: D
 \
 DURABILITY: A
 \
@@ -147,4 +147,4 @@ LEARNING: D
 
 Ability: 
 \
-The stand can unravel itself as gause to repair itself after taking damage, and to increase the range of its attacks.
+This part of the stand directly references King Kong. Similar to monster X, he mainly throws hands, but can also roar to buff others in power and durability.
