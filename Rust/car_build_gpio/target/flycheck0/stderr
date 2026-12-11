@@ -1,2 +1,4 @@
-    Checking car_build_gpio v0.1.0 (/home/dee/Documents/GitHub/Learning/Rust/car_build_gpio)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.14s
+    Checking car_build_gpio v0.1.0 (/home/denisel/Documents/GitHub/Learning/Rust/car_build_gpio)
+error: could not compile `car_build_gpio` (bin "car_build_gpio" test) due to 1 previous error; 2 warnings emitted
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `car_build_gpio` (bin "car_build_gpio") due to 1 previous error; 2 warnings emitted
