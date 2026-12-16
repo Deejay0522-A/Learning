@@ -5,8 +5,8 @@ use crossterm::event::{
 use crossterm::execute;
 use crossterm::terminal::{disable_raw_mode, enable_raw_mode};
 use rust_gpiozero::*;
-use std::io::{Stdout, stdout};
-
+use std::io::ErrorKind::Other;
+use std::io::{Result, Stdout, stdout};
 /*fn main() -> io::Result<()> {
     enable_raw_mode()?;
 
@@ -35,7 +35,7 @@ MotorRB = Pin(26)
  */
 // Pins currently set
 
-fn main() -> crossterm::Result<()> {
+fn main() -> Result<()> {
     let mut motor_left = Motor::new(21, 16);
     let mut motor_right = Motor::new(20, 26);
 
@@ -52,16 +52,41 @@ fn main() -> crossterm::Result<()> {
     loop {
         if let Event::Key(KeyEvent { code, kind, .. }) = event::read()? {
             match kind {
-                KeyEventKind::Press => match key_event.code {},
+                KeyEventKind::Press => match code {
+                    KeyCode::Char('w') => {
+                        motor_left.forward();
+                        motor_right.forward();
+                    }
+                    KeyCode::Char('a') => {}
+                    KeyCode::Char('s') => {
+                        motor_left.forward();
+                        motor_right.forward();
+                    }
+                    KeyCode::Char('d') => {}
+                    _other => {}
+                },
+                KeyEventKind::Repeat => match code {
+                    _other => {}
+                },
+                KeyEventKind::Release => match code {
+                    _other => {}
+                },
             }
+
             if code == KeyCode::Esc && kind == KeyEventKind::Press {
                 break;
             }
         }
     }
+
+    if enhanced {
+        let _ = execute!(out, PopKeyboardEnhancementFlags);
+    }
+    disable_raw_mode()?;
+    Ok(())
 }
 
-fn enable_key_types(out: &mut Stdout) -> crossterm::Result<()> {
+fn enable_key_types(out: &mut Stdout) -> Result<()> {
     execute!(
         out,
         PushKeyboardEnhancementFlags(
